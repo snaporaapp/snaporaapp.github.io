@@ -1,0 +1,143 @@
+<!doctype html>
+<!--
+  Snapora website home, published at https://snaporaapp.github.io/ from the
+  snaporaapp/snaporaapp.github.io repo. Static page, no scripts, no external fonts or trackers.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snapora: Photo &amp; Collage</title>
+<meta name="description" content="Snapora is an Android photo editor: enhance, cut out, blur backgrounds, retouch and make collages, all on your phone.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  :root {
+    --bg: #F5F5FA;
+    --card: #FFFFFF;
+    --text: #16162A;
+    --muted: #5E5F75;
+    --line: #E4E4EE;
+    --accent: #5B47E0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111118;
+      --card: #1B1B25;
+      --text: #ECECF4;
+      --muted: #A5A6BB;
+      --line: #2C2C3A;
+      --accent: #A99BFF;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  a { color: var(--accent); }
+  .hero {
+    background: linear-gradient(135deg, #FF9B73, #F06AA6 50%, #5B47E0);
+    color: #fff;
+    padding: 56px 16px 64px;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; }
+  .mark { width: 72px; height: 72px; border-radius: 20px; box-shadow: 0 10px 30px rgba(40, 20, 90, .25); display: block; }
+  h1 { font-size: 44px; line-height: 1.1; margin: 22px 0 10px; letter-spacing: -.02em; }
+  .lead { font-size: 19px; max-width: 34ch; margin: 0 0 26px; opacity: .95; }
+  .cta {
+    display: inline-block;
+    background: #fff;
+    color: #3A2BB0;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 999px;
+  }
+  .cta small { font-weight: 500; opacity: .7; }
+  main { padding: 48px 16px 24px; }
+  h2 { font-size: 24px; margin: 0 0 16px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 14px;
+    margin-bottom: 44px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 18px 18px 16px;
+  }
+  .card h3 { font-size: 17px; margin: 0 0 4px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; margin-right: 8px; vertical-align: 1px; }
+  .privacy {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 20px 22px;
+    margin-bottom: 40px;
+  }
+  .privacy p { margin: 0 0 8px; max-width: 64ch; }
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 22px 16px 40px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+  @media (max-width: 480px) {
+    h1 { font-size: 36px; }
+    .lead { font-size: 17px; }
+  }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <img class="mark" src="favicon.svg" alt="Snapora logo" width="72" height="72">
+      <h1>Snapora</h1>
+      <p class="lead">Edit a photo or make something new. Enhance, cut out, blur, retouch and make collages, all on your phone.</p>
+      <a class="cta" href="https://play.google.com/store/apps/details?id=io.snapora.editor">Get it on Google Play <small>· Android</small></a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h2>Quick fixes</h2>
+      <div class="grid">
+        <div class="card"><h3><span class="dot" style="background:#5B47E0"></span>Auto Enhance</h3><p>Brighter light, deeper contrast and richer color in one tap.</p></div>
+        <div class="card"><h3><span class="dot" style="background:#1FA885"></span>Person Cutout</h3><p>Finds the person and removes the background, ready to save as a PNG.</p></div>
+        <div class="card"><h3><span class="dot" style="background:#4A6CF0"></span>Blur Background</h3><p>A portrait-lens look that keeps the person in focus.</p></div>
+        <div class="card"><h3><span class="dot" style="background:#D9488C"></span>Smooth Skin</h3><p>Evens out skin tones and keeps the eyes sharp.</p></div>
+        <div class="card"><h3><span class="dot" style="background:#E2683A"></span>Filters</h3><p>Eight color looks, from warm and bright to mono.</p></div>
+      </div>
+
+      <h2>Make something</h2>
+      <div class="grid">
+        <div class="card"><h3>Photo Editor</h3><p>Crop, adjust and add text.</p></div>
+        <div class="card"><h3>Collage</h3><p>2 to 9 photos in a grid.</p></div>
+        <div class="card"><h3>Templates</h3><p>Ready-made layouts for covers, film strips, diaries and postcards.</p></div>
+        <div class="card"><h3>Freestyle</h3><p>Arrange photos freely on one canvas.</p></div>
+        <div class="card"><h3>Long and Wide Image</h3><p>Join photos top to bottom or side by side.</p></div>
+      </div>
+
+      <section class="privacy">
+        <h2>Your photos stay on your phone</h2>
+        <p>Every edit, including finding people and faces, happens on your device. Snapora never uploads your photos, and there's no account to create.</p>
+        <p><a href="privacy/">Read the privacy policy</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Snapora</span>
+      <a href="privacy/">Privacy Policy</a>
+      <a href="mailto:sk01022897466@gmail.com">sk01022897466@gmail.com</a>
+    </div>
+  </footer>
+</body>
+</html>
